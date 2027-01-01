@@ -75,7 +75,7 @@ Ha a sorból nem derül ki, ki kihez beszél: **fogalmazz úgy, hogy egyik se ke
 | **Josiah Trelawny** | Dagályos, színpadias, *drága barátom*. |
 | **Milton ügynök** | Hideg, fölényes, hivatalnokosan pontos. |
 | **Angelo Bronte** | Nagyúri, leereszkedő. Az olasz szavai maradnak. |
-| **Rains Fall** | Lassú, méltóságteljes, egyszerű. Ne legyen „filmes indián" (*én beszélni*). |
+| **Rains Fall** | Lassú, méltóságteljes, egyszerű. Ne legyen „filmes indián” (*én beszélni*). |
 
 ## 4. Szleng, akcentus, káromkodás
 
@@ -91,7 +91,7 @@ Ha a sorból nem derül ki, ki kihez beszél: **fogalmazz úgy, hogy egyik se ke
 - **Mindent, ami két `~` jel között áll, betűre pontosan hagyj meg** (például `~z~`, `~n~`, `~a~`). Ne fordítsd, ne töröld, ne tegyél bele szóközt. A sor eleji kód a sor elején marad.
 - A sor **azonosítóját** soha ne módosítsd. Egy angol sorból egy magyar sor lesz, sorokat ne vonj össze.
 - Hossz: lehetőleg legfeljebb az angol **110%-a**. Ha hosszabb, húzd meg a töltelékszavakat.
-- Idézőjel: „így". Gondolatjel: – szóközzel. Három pont: … vagy ..., ahogy az eredetiben van.
+- Idézőjel: „így”. Gondolatjel: – szóközzel. Három pont: … vagy ..., ahogy az eredetiben van.
 - Félbeszakított mondat végén ugyanaz a jel álljon, mint az angolban.
 - Ne használj csupa nagybetűt a kiabáláshoz, elég a felkiáltójel.
 - Számok: párbeszédben betűvel, ha rövid (*ötven dollár*), nagy összegnél számmal (*15 000 dollár*).
