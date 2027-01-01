@@ -88,7 +88,11 @@ Ha a sorból nem derül ki, ki kihez beszél: **fogalmazz úgy, hogy egyik se ke
 
 ## 5. Formai szabályok
 
-- **Mindent, ami két `~` jel között áll, betűre pontosan hagyj meg** (például `~z~`, `~n~`, `~a~`). Ne fordítsd, ne töröld, ne tegyél bele szóközt. A sor eleji kód a sor elején marad.
+- **Mindent, ami két `~` jel között áll, betűre pontosan hagyj meg**, ugyanabban a sorrendben. Ne fordítsd, ne töröld, ne tegyél bele szóközt.
+  - `~z~`: a párbeszéd jele, mindig a sor elején marad.
+  - `~sl:0.0:2.1~`, `~lr:0.3~`: időzítés. A feliratot részekre vágja, ezért **ugyanannál a gondolatnál** álljon, mint az angolban. Minden rész önmagában is olvasható legyen.
+  - `~rp~`, `~n~`, `~m~`: tagolás, maradjon nagyjából ugyanott.
+- A sorok azonosító szerint rendezettek, **nem a beszélgetés sorrendjében**. Fordítás előtt az egész küldetést olvasd végig, és keresd meg az összetartozó sorokat. A kisbetűvel kezdődő sor egy másik sor folytatása: kezdődjön magyarul is kisbetűvel, a három pont maradjon.
 - A sor **azonosítóját** soha ne módosítsd. Egy angol sorból egy magyar sor lesz, sorokat ne vonj össze.
 - Hossz: lehetőleg legfeljebb az angol **110%-a**. Ha hosszabb, húzd meg a töltelékszavakat.
 - Idézőjel: „így”. Gondolatjel: – szóközzel. Három pont: … vagy ..., ahogy az eredetiben van.
@@ -99,7 +103,7 @@ Ha a sorból nem derül ki, ki kihez beszél: **fogalmazz úgy, hogy egyik se ke
 
 ## 6. Prompt a fordítómodellhez
 
-A nagy mennyiség fordításához ezt add a modellnek, mögé másolva a teljes szószedetet. Egyszerre 30–50, **egymást követő** sort kapjon, hogy lássa a beszélgetést.
+A nagy mennyiség fordításához ezt add a modellnek, mögé másolva a teljes szószedetet. Ha belefér, egyszerre kapja meg egy küldetés összes sorát, mert a sorok nem a beszélgetés sorrendjében állnak.
 
 ```text
 Te egy magyar feliratfordító vagy. A Red Dead Redemption 2 párbeszédeit fordítod angolról magyarra.
@@ -126,5 +130,5 @@ Az `[ELLENŐRIZD]` jelölést a játékba töltés előtt ki kell venni a szöve
 
 ## 7. Még nem ellenőrzött
 
-- Megjelenik-e az **ő** és az **ű** a játék betűtípusával. Ezt egyetlen próbasorral kell tesztelni, mielőtt bármi nagyobb fordítás indul.
-- Milyen kódok fordulnak elő ténylegesen a sorokban, és milyen hosszú sor fér ki. Ehhez az angol szövegfájl kell.
+- Megjelenik-e az **ő** és az **ű** a játékban. A lett fordítás képernyőképein a hasonló ékezetek rendben vannak, de ezt magyarul is ki kell próbálni.
+- Működik-e a szövegcserélő mod az Epic-es változattal.
