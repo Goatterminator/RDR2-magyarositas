@@ -3,7 +3,7 @@
 
   kinyer  DUMP KÜLDETÉS...   angol sorok -> forras/<küldetés>.tsv
   ellenoriz [KÜLDETÉS...]    a forditas/ és a forras/ összevetése
-  epit    KIMENET.xml        minden forditas/*.tsv -> egy Translation.xml
+  epit    KIMENET.xml [KÜLDETÉS...]   forditas/ -> egy Translation.xml
 
 DUMP: a github.com/cedricalpatch/Red-Dead-Redemption-2-Text-Files másolata.
 KÜLDETÉS: a szövegtábla neve (wnt1aud) vagy azonosítója (0xCDD9BE04).
@@ -104,9 +104,9 @@ def ellenoriz(nevek):
     return 1 if osszes_hiba else 0
 
 
-def epit(kimenet):
+def epit(kimenet, nevek):
     sorok = {}
-    for ut in sorted(FORDITAS.glob("*.tsv")):
+    for ut in [FORDITAS / f"{n}.tsv" for n in nevek] or sorted(FORDITAS.glob("*.tsv")):
         uj, hibak = tsv(ut)
         if hibak:
             sys.exit(f"{ut.name}: {hibak[0]}")
@@ -128,7 +128,7 @@ if __name__ == "__main__":
             kinyer(dump, nevek)
         case ["ellenoriz", *nevek]:
             sys.exit(ellenoriz(nevek))
-        case ["epit", kimenet]:
-            epit(kimenet)
+        case ["epit", kimenet, *nevek]:
+            epit(kimenet, nevek)
         case _:
             sys.exit(__doc__)
